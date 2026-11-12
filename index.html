@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dce8ff">
+  <title>Navigation Menu V2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-heading">
+      <h1>NAVIGATION MENU V2</h1>
+      <svg class="scribble" viewBox="0 0 80 110" aria-hidden="true">
+        <path d="M13 4C-1 24 25 23 22 42s-18 9-9 25 29 7 22 26" />
+        <path d="m29 88 7 7-9 4" />
+      </svg>
+    </header>
+
+    <section class="demo" aria-label="Animated navigation menu demo">
+      <nav class="nav-bar" id="navBar" aria-label="Social navigation">
+        <span class="nav-glow" aria-hidden="true"></span>
+        <span class="active-orb" id="activeOrb" aria-hidden="true"></span>
+        <button class="nav-item active" data-label="Instagram" aria-label="Instagram" aria-pressed="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1"/></svg>
+        </button>
+        <button class="nav-item" data-label="Twitter" aria-label="Twitter" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 6.2a7.5 7.5 0 0 1-2.1.6 3.6 3.6 0 0 0 1.6-2 7.2 7.2 0 0 1-2.3.9 3.6 3.6 0 0 0-6.2 3.3 10.2 10.2 0 0 1-7.4-3.8 3.6 3.6 0 0 0 1.1 4.8 3.6 3.6 0 0 1-1.6-.4v.1a3.6 3.6 0 0 0 2.9 3.5 3.6 3.6 0 0 1-1.6.1 3.6 3.6 0 0 0 3.4 2.5A7.3 7.3 0 0 1 4 17.3a10.3 10.3 0 0 0 15.8-8.7v-.5A7.4 7.4 0 0 0 21 6.2Z"/></svg>
+        </button>
+        <button class="nav-item" data-label="GitHub" aria-label="GitHub" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.2 1.3-4.2-2.1-5.9-2.5M15 21v-3.1c0-.9.1-1.5-.4-2 3.2-.4 6.5-1.6 6.5-7.1a5.5 5.5 0 0 0-1.5-3.8 5 5 0 0 0-.1-3.8s-1.2-.4-4 1.5a13.7 13.7 0 0 0-7 0C5.7.8 4.5 1.2 4.5 1.2a5 5 0 0 0-.1 3.8A5.5 5.5 0 0 0 3 8.8c0 5.5 3.3 6.7 6.5 7.1-.5.5-.5 1.1-.5 2V21"/></svg>
+        </button>
+        <button class="nav-item" data-label="LinkedIn" aria-label="LinkedIn" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5.5v.1M10 19v-6c0-2 1.2-3.5 3.2-3.5s3.1 1.3 3.1 3.5v6M10 10v9"/></svg>
+        </button>
+      </nav>
+    </section>
+
+    <p class="instruction">Watch till end to get code</p>
+
+    <section class="source-section">
+      <div class="source-heading"><span>HTML <b>5</b></span><small>Take Screenshot 📸</small></div>
+      <article class="code-window">
+        <div class="window-dots"><i></i><i></i><i></i></div>
+        <pre><code><em>&lt;nav</em> class=<strong>"navigation"</strong><em>&gt;</em>
+  <em>&lt;ul&gt;</em>
+    <em>&lt;li</em> class=<strong>"active"</strong><em>&gt;</em>
+      <em>&lt;a</em> href=<strong>"#instagram"</strong><em>&gt;</em>
+        <em>&lt;ion-icon</em>
+          name=<strong>"logo-instagram"</strong><em>&gt;</em>
+        <em>&lt;/ion-icon&gt;</em>
+      <em>&lt;/a&gt;</em>
+    <em>&lt;/li&gt;</em>
+    <em>&lt;li&gt;&lt;a</em> href=<strong>"#twitter"</strong><em>&gt;</em>
+      <em>&lt;ion-icon</em>
+        name=<strong>"logo-twitter"</strong><em>&gt;</em>
+      <em>&lt;/ion-icon&gt;</em>
+    <em>&lt;/a&gt;&lt;/li&gt;</em>
+    <em>&lt;li&gt;&lt;a</em> href=<strong>"#github"</strong><em>&gt;</em>
+      <em>&lt;ion-icon</em>
+        name=<strong>"logo-github"</strong><em>&gt;</em>
+      <em>&lt;/ion-icon&gt;</em>
+    <em>&lt;/a&gt;&lt;/li&gt;</em>
+  <em>&lt;/ul&gt;</em>
+<em>&lt;/nav&gt;</em></code></pre>
+      </article>
+    </section>
+
+    <section class="source-section css-section">
+      <div class="source-heading"><span>CSS <b>3</b></span><small>Take Screenshot 📸</small></div>
+      <div class="code-columns">
+        <article class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <pre><code><comment>/* navigation container */</comment>
+.navigation {
+  position: relative;
+  width: 280px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  border-radius: 12px;
+}
+.navigation ul {
+  display: flex;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}</code></pre>
+        </article>
+        <article class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <pre><code>.navigation ul li a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 60px;
+  color: #fff;
+  transition: .5s;
+}
+.navigation ul li.active a {
+  transform: translateY(-25px);
+}
+.indicator {
+  position: absolute;
+  top: -30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #000;
+}</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <section class="source-section js-section">
+      <div class="source-heading"><span>JavaScript</span><small>Take Screenshot 📸</small></div>
+      <article class="code-window">
+        <div class="window-dots"><i></i><i></i><i></i></div>
+        <pre><code><pink>const</pink> items = document.querySelectorAll(<strong>'.nav-item'</strong>);
+<pink>const</pink> orb = document.querySelector(<strong>'.active-orb'</strong>);
+
+items.forEach((item, index) =&gt; {
+  item.addEventListener(<strong>'click'</strong>, () =&gt; {
+    items.forEach(link =&gt; {
+      link.classList.remove(<strong>'active'</strong>);
+      link.setAttribute(<strong>'aria-pressed'</strong>, <strong>'false'</strong>);
+    });
+    item.classList.add(<strong>'active'</strong>);
+    item.setAttribute(<strong>'aria-pressed'</strong>, <strong>'true'</strong>);
+    orb.style.transform = <strong>`translateX(${index * 70}px)`</strong>;
+  });
+});</code></pre>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <div class="creator"><span class="avatar">CS</span><span><b>Stella | Coding With Stella</b><small>@coding.stella</small></span></div>
+      <span class="footer-mark">X</span>
+      <div class="creator right"><span class="avatar dark">N</span><span><b>web developer | Aset</b><small>frontend experiments</small></span></div>
+    </footer>
+    <p class="end-card">You Will Get Source Code<br>On Codepen ✌️</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
